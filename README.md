@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Himanshu Singh
 
-### 💻 B.Tech CSE (AI/ML) | DSA & Problem Solving
+### 💻 B.Tech CSE (AI/ML) | DSA & Problem Solving 
 
 I'm a Computer Science Engineering student specializing in **Artificial Intelligence & Machine Learning**, currently focused on strengthening my **Data Structures & Algorithms** and problem-solving skills through consistent LeetCode practice.
 
