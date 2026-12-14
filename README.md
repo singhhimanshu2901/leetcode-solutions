@@ -136,6 +136,7 @@ leetcode-solutions/
 | [1046-last-stone-weight](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1046-last-stone-weight/) | Easy |
 | [1254-number-of-closed-islands](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1480-running-sum-of-1d-array/) | Easy |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/2799-count-complete-subarrays-in-an-array/) | Medium |
 | [3718-smallest-missing-multiple-of-k](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -289,6 +290,7 @@ leetcode-solutions/
 | [0463-island-perimeter](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0463-island-perimeter/) | Easy |
 | [0733-flood-fill](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0733-flood-fill/) | Easy |
 | [1254-number-of-closed-islands](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1254-number-of-closed-islands/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -356,6 +358,7 @@ leetcode-solutions/
 | [0124-binary-tree-maximum-path-sum](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0300-longest-increasing-subsequence](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0678-valid-parenthesis-string/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
