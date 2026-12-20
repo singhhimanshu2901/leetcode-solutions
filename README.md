@@ -141,6 +141,7 @@ leetcode-solutions/
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/2799-count-complete-subarrays-in-an-array/) | Medium |
 | [3718-smallest-missing-multiple-of-k](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -381,6 +382,7 @@ leetcode-solutions/
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1441-build-an-array-with-stack-operations](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/2816-double-a-number-represented-as-a-linked-list/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
@@ -391,6 +393,7 @@ leetcode-solutions/
 | [0503-next-greater-element-ii](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0739-daily-temperatures](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0739-daily-temperatures/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
