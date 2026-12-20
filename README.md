@@ -489,4 +489,8 @@ leetcode-solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1148-article-views-i](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1148-article-views-i/) | Easy |
 <!---LeetCode Topics End-->
