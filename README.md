@@ -248,6 +248,7 @@ leetcode-solutions/
 | [0078-subsets](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0078-subsets/) | Medium |
 | [0187-repeated-dna-sequences](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0187-repeated-dna-sequences/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -283,6 +284,7 @@ leetcode-solutions/
 | [0189-rotate-array](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0189-rotate-array/) | Medium |
 | [0202-happy-number](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0202-happy-number/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/2816-double-a-number-represented-as-a-linked-list/) | Medium |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/3622-check-divisibility-by-digit-sum-and-product/) | Easy |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
@@ -295,6 +297,7 @@ leetcode-solutions/
 | [0200-number-of-islands](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0463-island-perimeter](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0463-island-perimeter/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0733-flood-fill](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0733-flood-fill/) | Easy |
 | [1254-number-of-closed-islands](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1339-maximum-product-of-splitted-binary-tree](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1339-maximum-product-of-splitted-binary-tree/) | Medium |
@@ -303,6 +306,7 @@ leetcode-solutions/
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0463-island-perimeter](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0463-island-perimeter/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0733-flood-fill](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0733-flood-fill/) | Easy |
 | [1254-number-of-closed-islands](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1254-number-of-closed-islands/) | Medium |
 ## Union-Find
