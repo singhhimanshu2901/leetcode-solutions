@@ -539,6 +539,7 @@ leetcode-solutions/
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0185-department-top-three-salaries](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0185-department-top-three-salaries/) | Hard |
 | [0550-game-play-analysis-iv](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0550-game-play-analysis-iv/) | Medium |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
 | [1148-article-views-i](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1148-article-views-i/) | Easy |
