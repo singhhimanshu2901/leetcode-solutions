@@ -117,6 +117,7 @@ leetcode-solutions/
 | [0046-permutations](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0046-permutations/) | Medium |
 | [0049-group-anagrams](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0051-n-queens](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0051-n-queens/) | Hard |
+| [0068-text-justification](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0068-text-justification/) | Hard |
 | [0074-search-a-2d-matrix](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0078-subsets](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0078-subsets/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
@@ -191,6 +192,7 @@ leetcode-solutions/
 | [0022-generate-parentheses](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0049-group-anagrams](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0049-group-anagrams/) | Medium |
+| [0068-text-justification](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0068-text-justification/) | Hard |
 | [0072-edit-distance](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0072-edit-distance/) | Medium |
 | [0076-minimum-window-substring](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0076-minimum-window-substring/) | Hard |
 | [0125-valid-palindrome](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0125-valid-palindrome/) | Easy |
@@ -524,6 +526,7 @@ leetcode-solutions/
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0068-text-justification](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0068-text-justification/) | Hard |
 | [1441-build-an-array-with-stack-operations](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Range Minimum/Maximum Query
