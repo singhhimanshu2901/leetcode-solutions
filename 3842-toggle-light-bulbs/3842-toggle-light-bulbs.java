@@ -1,17 +1,1 @@
-class Solution {
-    public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
-        int n = bulbs.size();
-        List<Integer> list = new ArrayList<>();
-        for(int i=0 ; i<n ; i++){
-            int k = bulbs.get(i);
-            if(list.contains(k)){
-                list.remove(Integer.valueOf(k));
-            }
-            else{
-                list.add(k);
-            }
-        }
-        Collections.sort(list);
-        return list;
-    }
-}
+class Solution { public java.util.List<Integer> toggleLightBulbs(java.util.List<Integer> bulbs) { boolean[] on = new boolean[101]; for (int b : bulbs) on[b] = !on[b]; java.util.List<Integer> ans = new java.util.ArrayList<>(); for (int i = 1; i <= 100; i++) if (on[i]) ans.add(i); return ans; } }
