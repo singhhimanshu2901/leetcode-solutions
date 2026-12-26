@@ -116,6 +116,7 @@ leetcode-solutions/
 | [0042-trapping-rain-water](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0042-trapping-rain-water/) | Hard |
 | [0046-permutations](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0046-permutations/) | Medium |
 | [0049-group-anagrams](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0049-group-anagrams/) | Medium |
+| [0051-n-queens](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0051-n-queens/) | Hard |
 | [0074-search-a-2d-matrix](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0078-subsets](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0078-subsets/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
@@ -460,6 +461,7 @@ leetcode-solutions/
 | [0022-generate-parentheses](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0022-generate-parentheses/) | Medium |
 | [0039-combination-sum](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0039-combination-sum/) | Medium |
 | [0046-permutations](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0046-permutations/) | Medium |
+| [0051-n-queens](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0051-n-queens/) | Hard |
 | [0078-subsets](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0078-subsets/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
@@ -529,4 +531,8 @@ leetcode-solutions/
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
 | [1148-article-views-i](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1148-article-views-i/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
+## Algorithm X
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0051-n-queens](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0051-n-queens/) | Hard |
 <!---LeetCode Topics End-->
