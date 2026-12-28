@@ -152,6 +152,7 @@ leetcode-solutions/
 | [1441-build-an-array-with-stack-operations](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1480-running-sum-of-1d-array/) | Easy |
+| [1679-max-number-of-k-sum-pairs](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/2799-count-complete-subarrays-in-an-array/) | Medium |
@@ -179,6 +180,7 @@ leetcode-solutions/
 | [0496-next-greater-element-i](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0496-next-greater-element-i/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0567-permutation-in-string](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0567-permutation-in-string/) | Medium |
+| [1679-max-number-of-k-sum-pairs](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/2799-count-complete-subarrays-in-an-array/) | Medium |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
@@ -222,6 +224,7 @@ leetcode-solutions/
 | [0242-valid-anagram](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0295-find-median-from-data-stream](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [1679-max-number-of-k-sum-pairs](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Shell
@@ -253,6 +256,7 @@ leetcode-solutions/
 | [0443-string-compression](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0443-string-compression/) | Medium |
 | [0567-permutation-in-string](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0567-permutation-in-string/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0876-middle-of-the-linked-list/) | Easy |
+| [1679-max-number-of-k-sum-pairs](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
