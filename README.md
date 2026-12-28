@@ -125,6 +125,7 @@ leetcode-solutions/
 | [0084-largest-rectangle-in-histogram](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0088-merge-sorted-array](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0135-candy](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0135-candy/) | Hard |
 | [0150-evaluate-reverse-polish-notation](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0189-rotate-array](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0189-rotate-array/) | Medium |
@@ -346,6 +347,7 @@ leetcode-solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0011-container-with-most-water/) | Medium |
+| [0135-candy](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0135-candy/) | Hard |
 | [0334-increasing-triplet-subsequence](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0334-increasing-triplet-subsequence/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
