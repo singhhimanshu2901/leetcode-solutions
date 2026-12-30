@@ -156,6 +156,7 @@ leetcode-solutions/
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1679-max-number-of-k-sum-pairs](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/2799-count-complete-subarrays-in-an-array/) | Medium |
@@ -184,6 +185,7 @@ leetcode-solutions/
 | [0560-subarray-sum-equals-k](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0567-permutation-in-string](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0567-permutation-in-string/) | Medium |
 | [1679-max-number-of-k-sum-pairs](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2799-count-complete-subarrays-in-an-array](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/2799-count-complete-subarrays-in-an-array/) | Medium |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
@@ -214,6 +216,7 @@ leetcode-solutions/
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/2904-shortest-and-lexicographically-smallest-beautiful-string/) | Medium |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
@@ -359,6 +362,7 @@ leetcode-solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/singhhimanshu2901/leetcode-solutions/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
